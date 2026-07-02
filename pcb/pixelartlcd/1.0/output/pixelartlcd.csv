@@ -1,0 +1,6 @@
+"Part";"Value";"Device";"Package";"Description";"PROD_ID";"UNIT_PRICE";"VENDOR_ID";"VENDOR_SKU";
+"B1";"ARDUINO_MEGA_R3-NOSILK";"ARDUINO_MEGA_R3-NOSILK";"ARDUINO_MEGA-NO-SILK";"Arduino Mega R3";"";"";"";"";
+"J1";"POWER_JACK";"POWER_JACK";"POWER_JACK_PTH";"Power Jack Connector";"CONN-08197";"0.66";"RS Components";"448-382";
+"J2";"";"BANANA_CONN";"BANANA_CONN";"Through-hole Banana Jack";"";"";"";"";
+"J3";"";"BANANA_CONN";"BANANA_CONN";"Through-hole Banana Jack";"";"";"";"";
+"U$1";"2X08-IDC";"2X08-IDC";"2X08-IDC";"2x08 IDC Male Shrouded Header";"";"0.43";"RS Components";"674-1237";
