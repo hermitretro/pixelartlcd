@@ -27,7 +27,7 @@ your choice.
 
 The entire package is Copyright (c) Hermit Retro Products.
 
-# Installation
+# Firmware Installation
 
 The firmware is designed to be uploaded via `platformio`.
 
@@ -35,4 +35,25 @@ The firmware is designed to be uploaded via `platformio`.
 
 A schematic and layout is included for Eagle. Gerbers for manufacture
 via JLCPCB, or similar, is straightforward from here.
+
+# Power Supply
+
+You will need a 5V DC/4A output power supply to power this project.
+
+# Build
+
+There are guidance images in the `img` folder.
+
+1) Solder the connectors onto the underside of the PCB
+2) Solder the DC barrel jack onto the PCB upper surface
+3) Solder the IDC connector onto the PCB upper surface
+4) Solder the Adafruit LCD spade connectors onto the PCB
+5) Plug the Hermit Retro PCB into the Arduino Mega
+6) Power the Arduino Mega directly via USB and flash the firmware
+7) Unplug the USB power from the Arduino Mega
+8) Connect the IDC ribbon cable to the appropriate connector on the 
+   Hermit Retro PCB and the Adafruit LCD
+9) Connect one of the Adafruit power connectors to the Adafruit LCD
+10) Plug the adapter in and connect it to the DC barrel jack on the
+    Hermit Retro PCB. Sabreman should appear
 
